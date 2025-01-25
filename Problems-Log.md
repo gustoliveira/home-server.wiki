@@ -1,4 +1,5 @@
-### xml document error after upgrade - 24 Jan 2025, 12:19
+### 24 Jan 2025, 12:19
+#### xml document error after upgrade
 
 I was not being able to access any resource from media stack (jellyfin, radarr, sonarr, etc).
 
